@@ -1,0 +1,48 @@
+.message-item {
+  display: flex;
+  padding: 10px;
+  border: none;
+}
+.list-group{ 
+    background-color: transparent !important;
+}
+
+.message-content {
+  max-width: 70%;
+  padding: 10px;
+  border-radius: 15px;
+  word-wrap: break-word;
+}
+
+.sent {
+  justify-content: flex-end;
+}
+
+.sent .message-content {
+  background-color: #007bff;
+  color: white;
+  text-align: right;
+  border-top-right-radius: 0;
+}
+
+.received {
+  justify-content: flex-start;
+}
+
+.received .message-content {
+  background-color: #2c2c2c;
+  color: white;
+  text-align: left;
+  border-top-left-radius: 0;
+}
+
+.message-user {
+  font-weight: bold;
+  font-size: 0.8rem;
+  margin-bottom: 5px;
+}
+.list-group,
+.list-group-item {
+  background-color: transparent !important;
+  border: none !important;
+}
